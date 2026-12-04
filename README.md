@@ -9,10 +9,7 @@ it lies.
 
 ## Start here
 
-- **[dispatch-runtime](https://github.com/utopia-models/dispatch-runtime)**: the dispatch layer as a
-  public repo. Two schedulers reading the queue in the same second both passed a check-then-launch guard
-  (a 26 to 27 second gap), because a systemd unit name is no mutex across unix users. One `flock` held
-  across the check and the launch closed it; the race test fails by design if you remove the lock.
+- **[00OS-origin-public](https://github.com/kxagent/00OS-origin-public)**: an on-demand, description-triggered skill library for coding agents; first AI rules 2025-02-13, 248 skill files 2025-04-02.
 - **[tyleryouk.com](https://tyleryouk.com)**: three problems and how each was found.
 
 ## Contact
