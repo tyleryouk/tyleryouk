@@ -1,17 +1,15 @@
 # Tyler Youk
 
-Software engineer. I measure before I fix.
+Backend, infrastructure and observability engineer. I started programming at 11 and landed my first internship at 16, building iOS at a startup in the Bay Area. I've been writing production backend code ever since.
 
-Satellite ground systems by day. Agent infrastructure the rest of the time: Claude Code agents run as
-separate unix users on one Ubuntu server, a GitHub project board is the only work queue, each issue runs
-as its own systemd unit, and git is the state. I design it, write the specs it runs on, and debug it when
-it lies.
+Today I build the systems behind satellite ground stations: metrics pipelines, monitoring and alerting, and the tasking API.
 
-## Start here
+## Selected work
 
-- **[00OS-origin-public](https://github.com/kxagent/00OS-origin-public)**: an on-demand, description-triggered skill library for coding agents; first AI rules 2025-02-13, 248 skill files 2025-04-02.
-- **[tyleryouk.com](https://tyleryouk.com)**: three problems and how each was found.
+- [Cutting a 55-second metrics scrape to 40 milliseconds](https://tyleryouk.com/work/scrape-55s-to-40ms)
+- [27 metric families at 99.97% scrape availability](https://tyleryouk.com/work/27-metric-families-99-97)
+- [00OS-origin-public](https://github.com/kxagent/00OS-origin-public): an on-demand skill library for coding agents.
 
-## Contact
+## Elsewhere
 
-[dev@tyleryouk.com](mailto:dev@tyleryouk.com) · [Resume (PDF)](https://tyleryouk.com/resume.pdf) · [Book a call](https://tyleryouk.com/call)
+[tyleryouk.com](https://tyleryouk.com) · [Writing](https://tyleryouk.com/writing) · [Resume (PDF)](https://tyleryouk.com/resume.pdf) · [Book a call](https://tyleryouk.com/call) · [dev@tyleryouk.com](mailto:dev@tyleryouk.com)
