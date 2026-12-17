@@ -8,7 +8,7 @@ Today I build the systems behind satellite ground stations: metrics pipelines, m
 
 - [Cutting a 55-second metrics scrape to 40 milliseconds](https://tyleryouk.com/work/scrape-55s-to-40ms)
 - [27 metric families at 99.97% scrape availability](https://tyleryouk.com/work/27-metric-families-99-97)
-- [00OS-origin-public](https://github.com/kxagent/00OS-origin-public): an on-demand skill library for coding agents.
+- [00OS-origin-public](https://github.com/tyleryouk/00OS-origin-public): an on-demand skill library for coding agents.
 
 ## Elsewhere
 
